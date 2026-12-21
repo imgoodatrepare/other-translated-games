@@ -22,6 +22,7 @@
 * **특징**:
   * 좌우 방향키로 빌딩 자체를 움직여 번지 로프에 매달린 정원 요정을 흔들어 엘프들을 날려버리는 독특한 물리 액션
   * 건물에서 벽돌을 뽑아 던지거나(`Spacebar`), 공습(`Shift`/`Enter`)을 호출해 콤보와 하이스코어를 노리는 쾌감
+  * 그리고 **더 많은 것들**
 * **다운로드 / 실행**: **[garden-gnome-carnage-kr.zip 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/garden-gnome-carnage-kr.zip)** (압축 해제 후 **`ggc_kr.exe`** 실행 / [폴더 보기](./garden-gnome-carnage)) *(한글 폰트·배경 이미지 `kr_*.png`는 압축 파일 안에 이미 동봉되어 있으므로 별도 다운로드 없이 그대로 실행하면 됩니다.)*
 * **한국어 패치 내역**:
   * 메인 메뉴, 일시정지 메뉴, 프로팁(16종), 초보자 안내 문구 등 **30개 코드 문자열** 번역
