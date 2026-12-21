@@ -47,6 +47,9 @@
 
 ## 라이선스 및 출처 (License & Credits)
 
+* **원작자 공식 웹사이트**: **Daniel Remar (Remar Games)** — https://www.remar.se/daniel/
+  * [Garden Gnome Carnage 공식 페이지](https://www.remar.se/daniel/ggc.php)
+  * [Hyper Princess Pitch 공식 페이지](https://www.remar.se/daniel/pitch.php)
 * **Garden Gnome Carnage**: Design, code, graphics, SFX edit by **Daniel Remar** / Producer **Joel Nyström** / Music by **Magnus "SoulEye" Pålsson, Jacob Wallén**
 * **Hyper Princess Pitch**: Design, code, graphics, SFX edit by **Daniel Remar** / Music by **Niklas Ström** / Voices by **Camila Dalence, Fredrik Andreasson, Anastasia Matuszewski**
 
