@@ -1,0 +1,354 @@
+[
+  {
+    "id": "GGC_0001",
+    "source_type": "script",
+    "location": "scr_save",
+    "line": 10,
+    "original": "I wonder what this sentence is doing here.",
+    "context": "tauntstring=\"I wonder what this sentence is doing here.\";"
+  },
+  {
+    "id": "GGC_0002",
+    "source_type": "script",
+    "location": "scr_save",
+    "line": 12,
+    "original": "Yes, this sentence really controls which music to use.",
+    "context": "tauntstring=\"Yes, this sentence really controls which music to use.\";"
+  },
+  {
+    "id": "GGC_0003",
+    "source_type": "script",
+    "location": "scr_load",
+    "line": 171,
+    "original": "Yes, this sentence really controls which music to use.",
+    "context": "if (tempmusic==\"Yes, this sentence really controls which music to use.\")"
+  },
+  {
+    "id": "GGC_0004",
+    "source_type": "script",
+    "location": "scr_sabotcreate",
+    "line": 18,
+    "original": "do not enter",
+    "context": "cancel=1; //allow user to input \"do not enter\" in hiscore"
+  },
+  {
+    "id": "GGC_0005",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 3,
+    "original": "THE A AND D KEYS CONTROL THE WIND",
+    "context": "global.protiptext[1]=\"THE A AND D KEYS CONTROL THE WIND\";"
+  },
+  {
+    "id": "GGC_0006",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 4,
+    "original": "LOW ON BRICKS? LET CAT REACH CHIMNEY FOR A REFILL",
+    "context": "global.protiptext[2]=\"LOW ON BRICKS? LET CAT REACH CHIMNEY FOR A REFILL\";"
+  },
+  {
+    "id": "GGC_0007",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 5,
+    "original": "CATCH CAT ON HOUSE TWICE TO MAKE IT SPARKLE",
+    "context": "global.protiptext[3]=\"CATCH CAT ON HOUSE TWICE TO MAKE IT SPARKLE\";"
+  },
+  {
+    "id": "GGC_0008",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 6,
+    "original": "SPARKLY CAT GIVES GOLDEN BRICK REFILLS WHEN IT REACHES CHIMNEY",
+    "context": "global.protiptext[4]=\"SPARKLY CAT GIVES GOLDEN BRICK REFILLS WHEN IT REACHES CHIMNEY\";"
+  },
+  {
+    "id": "GGC_0009",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 7,
+    "original": "WITH A FULL GOLD HOUSE, GET ANOTHER GOLD REFILL FOR DIAMOND GGC",
+    "context": "global.protiptext[5]=\"WITH A FULL GOLD HOUSE, GET ANOTHER GOLD REFILL FOR DIAMOND GGC\";"
+  },
+  {
+    "id": "GGC_0010",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 8,
+    "original": "WITH A FULL GOLD HOUSE WITH DIAMOND GGC, GET ANOTHER GOLD REFILL",
+    "context": "global.protiptext[6]=\"WITH A FULL GOLD HOUSE WITH DIAMOND GGC, GET ANOTHER GOLD REFILL\";"
+  },
+  {
+    "id": "GGC_0011",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 9,
+    "original": "NO AIRSTRIKES? BOUNCE CAT OFF SCREEN UNTIL PRINCESS ARRIVES",
+    "context": "global.protiptext[7]=\"NO AIRSTRIKES? BOUNCE CAT OFF SCREEN UNTIL PRINCESS ARRIVES\";"
+  },
+  {
+    "id": "GGC_0012",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 10,
+    "original": "NO AIRSTRIKES? DOUBLE BOUNCE CAT FOR INSTANT PRINCESS",
+    "context": "global.protiptext[8]=\"NO AIRSTRIKES? DOUBLE BOUNCE CAT FOR INSTANT PRINCESS\";"
+  },
+  {
+    "id": "GGC_0013",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 11,
+    "original": "FILL WHOPEE-METER AND USE AN AIRSTRIKE FOR MINIGAME",
+    "context": "global.protiptext[9]=\"FILL WHOPEE-METER AND USE AN AIRSTRIKE FOR MINIGAME\";"
+  },
+  {
+    "id": "GGC_0014",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 12,
+    "original": "WIN MINIGAME FOR CHIMNEY PRINCESS",
+    "context": "global.protiptext[10]=\"WIN MINIGAME FOR CHIMNEY PRINCESS\";"
+  },
+  {
+    "id": "GGC_0015",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 13,
+    "original": "COLLECT GOLD CAT IN MINIGAME FOR ULTIMATE CHIMNEY PRINCESS",
+    "context": "global.protiptext[11]=\"COLLECT GOLD CAT IN MINIGAME FOR ULTIMATE CHIMNEY PRINCESS\";"
+  },
+  {
+    "id": "GGC_0016",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 14,
+    "original": "ROCK THE HOUSE AND SHAKE THEM ELVES OFF",
+    "context": "global.protiptext[12]=\"ROCK THE HOUSE AND SHAKE THEM ELVES OFF\";"
+  },
+  {
+    "id": "GGC_0017",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 15,
+    "original": "ERRATIC WIND KNOCKS PARACHUTING PRESENTS OUT OF THE SKY",
+    "context": "global.protiptext[13]=\"ERRATIC WIND KNOCKS PARACHUTING PRESENTS OUT OF THE SKY\";"
+  },
+  {
+    "id": "GGC_0018",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 16,
+    "original": "REINFORCEMENTS ARRIVE AT 80'000 AND 500'000 POINTS",
+    "context": "global.protiptext[14]=\"REINFORCEMENTS ARRIVE AT 80'000 AND 500'000 POINTS\";"
+  },
+  {
+    "id": "GGC_0019",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 17,
+    "original": "PRESS UP TO INCREASE LEVEL UP TO 25",
+    "context": "global.protiptext[15]=\"PRESS UP TO INCREASE LEVEL UP TO 25\";"
+  },
+  {
+    "id": "GGC_0020",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 18,
+    "original": "HOLD DOWN TO CHARGE BRICKOPALYPSE",
+    "context": "global.protiptext[16]=\"HOLD DOWN TO CHARGE BRICKOPALYPSE\";"
+  },
+  {
+    "id": "GGC_0021",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 25,
+    "original": "DCR0150000",
+    "context": "file_text_write_string(fileid,\"DCR0150000\");"
+  },
+  {
+    "id": "GGC_0022",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 27,
+    "original": "RLY0120000",
+    "context": "file_text_write_string(fileid,\"RLY0120000\");"
+  },
+  {
+    "id": "GGC_0023",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 29,
+    "original": "JOE0100000",
+    "context": "file_text_write_string(fileid,\"JOE0100000\");"
+  },
+  {
+    "id": "GGC_0024",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 31,
+    "original": "PIE0080000",
+    "context": "file_text_write_string(fileid,\"PIE0080000\");"
+  },
+  {
+    "id": "GGC_0025",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 33,
+    "original": "CAT0060000",
+    "context": "file_text_write_string(fileid,\"CAT0060000\");"
+  },
+  {
+    "id": "GGC_0026",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 35,
+    "original": "ERI0040000",
+    "context": "file_text_write_string(fileid,\"ERI0040000\");"
+  },
+  {
+    "id": "GGC_0027",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 37,
+    "original": "NIS0020000",
+    "context": "file_text_write_string(fileid,\"NIS0020000\");"
+  },
+  {
+    "id": "GGC_0028",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 39,
+    "original": "GGC0010000",
+    "context": "file_text_write_string(fileid,\"GGC0010000\");"
+  },
+  {
+    "id": "GGC_0029",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 43,
+    "original": "0000000000000000",
+    "context": "file_text_write_string(fileid,\"0000000000000000\");"
+  },
+  {
+    "id": "GGC_0030",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 49,
+    "original": "I wonder what this sentence is doing here.",
+    "context": "file_text_write_string(fileid,\"I wonder what this sentence is doing here.\");"
+  },
+  {
+    "id": "GGC_0031",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 70,
+    "original": "Start game",
+    "context": "text[0]=\"Start game\";"
+  },
+  {
+    "id": "GGC_0032",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 71,
+    "original": "Info",
+    "context": "text[1]=\"Info\";"
+  },
+  {
+    "id": "GGC_0033",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 72,
+    "original": "Fullscreen",
+    "context": "text[2]=\"Fullscreen\";"
+  },
+  {
+    "id": "GGC_0034",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 73,
+    "original": "Music",
+    "context": "text[3]=\"Music\";"
+  },
+  {
+    "id": "GGC_0035",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 74,
+    "original": "Quit",
+    "context": "text[4]=\"Quit\";"
+  },
+  {
+    "id": "GGC_0036",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 75,
+    "original": "Music: Magnus",
+    "context": "text[5]=\"Music: Magnus\";"
+  },
+  {
+    "id": "GGC_0037",
+    "source_type": "script",
+    "location": "scr_mainsabotcreate",
+    "line": 76,
+    "original": "Music: Jacob",
+    "context": "text[6]=\"Music: Jacob\";"
+  },
+  {
+    "id": "GGC_0038",
+    "source_type": "object",
+    "location": "obj_protip (Create:0)",
+    "line": 14,
+    "original": "PRO TIP ",
+    "context": "text=\"PRO TIP \"+string(temprand)+\":\";"
+  },
+  {
+    "id": "GGC_0039",
+    "source_type": "object",
+    "location": "obj_noobtip (Step:0)",
+    "line": 1,
+    "original": "PRESS SPACE TO GRAB BRICKS FROM THE HOUSE AND THROW THEM",
+    "context": "text=\"PRESS SPACE TO GRAB BRICKS FROM THE HOUSE AND THROW THEM\""
+  },
+  {
+    "id": "GGC_0040",
+    "source_type": "object",
+    "location": "obj_pause (Create:0)",
+    "line": 4,
+    "original": "Resume",
+    "context": "text[0]=\"Resume\";"
+  },
+  {
+    "id": "GGC_0041",
+    "source_type": "object",
+    "location": "obj_pause (Create:0)",
+    "line": 5,
+    "original": "Retry",
+    "context": "text[1]=\"Retry\";"
+  },
+  {
+    "id": "GGC_0042",
+    "source_type": "object",
+    "location": "obj_pause (Create:0)",
+    "line": 6,
+    "original": "Main menu",
+    "context": "text[2]=\"Main menu\";"
+  },
+  {
+    "id": "GGC_0043",
+    "source_type": "object",
+    "location": "obj_pause (Create:0)",
+    "line": 7,
+    "original": "Quit",
+    "context": "text[3]=\"Quit\";"
+  },
+  {
+    "id": "GGC_0044",
+    "source_type": "object",
+    "location": "obj_pause (Draw:0)",
+    "line": 27,
+    "original": "PRO TIP ",
+    "context": "tiptext1=\"PRO TIP \"+string(gettip)+\":\";"
+  }
+]

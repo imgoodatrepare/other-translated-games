@@ -1,0 +1,137 @@
+GARDEN GNOME CARNAGE
+Remar Games 2007
+Updated 4 August 2022
+
+For more of my games and work, visit www.remar.se/daniel. This game is entirely free. Bundling this game with adware (or any sort of install programs) or selling it for money is illegal.
+
+
+
+-----------------
+TABLE OF CONTENTS
+-----------------
+
+ 1. Background
+ 2. Controls
+ 3. Gameplay and scoring
+ 4. Version history
+ 5. Credits
+
+
+
+-------------
+1. BACKGROUND
+-------------
+
+Garden gnomes don't like holidays. You, a gnome of the big city, have had enough
+of those pesky elves climbing your skyscraper to drop gifts down the chimney.
+You put remote-controlled wheels on the skyscraper and tie yourself to the
+chimney with a bungee rope. This holiday, the elves will fly.
+
+YOU ARE THE GARDEN GNOME.
+
+
+
+-----------
+2. Controls
+-----------
+
+Left and Right: Move skyscraper
+Space: Grab / Release brick
+Shift or Enter: Airstrike
+
+Escape: Pause
+F4: Change to fullscreen mode and back
+Alt+F4: Quit immediately
+
+
+
+-----------------------
+3. GAMEPLAY AND SCORING
+-----------------------
+
+You control the skyscraper, to which you are attached with the bungee rope.
+Drive left and right to make the gnome swing from side to side, knocking away
+the elves before they reach the chimney. You can also rip bricks from the
+skyscraper and fling them at the elves with Spacebar, or call in an airstrike
+with Shift or Enter. Beware of the flying sleighs - if they land on the roof,
+elves will jump out and untie the rope.
+
+The faster you send an elf or sleigh flying, no matter what you hit them with,
+the more points you earn. You also get bonus points for knocking a gift-clad
+elf out of the screen. If you make an elf fly into a sleigh (or vice versa),
+or a sleigh hits another sleigh, they will start a combo which will earn you
+considerably more points.
+
+There are many secret tricks, techniques and controls, which are revealed by
+a "pro tip" each time you lose the game. You can view your collected pro tips
+from the main menu.
+
+Keep swinging!
+
+
+
+------------------
+4. VERSION HISTORY
+------------------
+
+Version 6 (4 August 2022):
+
+-Fixed pro tips not unlocking correctly.
+
+
+
+Version 5 (11 July 2021):
+
+-Since Flash is no longer supported by Internet browsers as of 2021, the Flash
+  version of Garden Gnome Carnage can no longer be easily played. Therefore this
+  version patches in the improvements I made for that version, and many more:
+-New main menu interface.
+-New pause menu interface.
+-You can now choose between the original music and the Flash version music.
+-Replaced the instructions picture.
+-The fullscreen mode displays in 2x size (instead of disregarding aspect ratio).
+-You can now press Alt+F4 to quit the game.
+-Replaced the button mashing minigame (slightly easier than the Flash version).
+-Princess Pitch now appears from the chimney if you win the minigame.
+-Added doombricks (with a full gold house and diamond GGC, get a gold refill).
+-Added third gnome (arrives at 500'000 points).
+-Cat no longer stops sparkling until he reaches the chimney.
+-Cat's brick refills are now worth 2'000 points.
+-Cat's gold brick refills are now worth 8'000 points.
+-Cat now flies in a random direction from brick refills instead of to the right.
+-Thrown bricks now have bigger, square-shaped hitboxes.
+-Enemies still on screen after a Whopee can start Whopee-elegible combos (rare).
+-Did not add House Whopee from the Flash version since it was deemed too creepy.
+-Parachuting diamond brick elves now create five golden bricks when exploding.
+-There are now brickstrikes (1/5 chance) and gold brickstrikes (1/10 chance).
+-The airplane is now replaced with Catstrike during brickstrikes.
+-You now press Down instead of S to engage brickopalypse.
+-You now press Up instead of W to increase the level.
+-Pressing Up now increases the level by 2, and up to 25 instead of 15.
+-You no longer need to have over 10'000 points to get a pro tip when you lose.
+-Added "friend" indicator when Cat appears.
+-Updated pro tips.
+-Unlocked pro tips are displayed in sequence while the game is paused.
+-Pro tips are now unlocked sequentially instead of randomly.
+-Fixed some minor bugs in the highscore name entry.
+-Reduced screen shaking, so the screen doesn't flicker during heavy action.
+-Diamond explosions are now blue.
+-Combined explosive forces applied to elves are now more accurate.
+-The music files are now located in a music folder. If the game doesn't find the
+  files there, it instead looks in the base game folder.
+-Added manual.txt.
+
+
+
+----------
+5. CREDITS
+----------
+
+Game design, code, minor music, graphics and SFX edit: Daniel Remar
+Producer: Joel Nyström
+Music: Magnus "SoulEye" Pålsson, Jacob Wallén
+Voice: Joel Nyström, Linus Sjöholm, Johannes Helgesson, Camila Dalence,
+ Eric Thelander
+Thanks to: Jesper Bylund, Mattias Manilla, Eo, Unnar Freyr Hlynsson
+
+Secret note: Remar Games' highscore in this version is 3'080'125.

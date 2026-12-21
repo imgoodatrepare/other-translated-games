@@ -1,0 +1,5 @@
+*.sav
+*.log
+__pycache__/
+Thumbs.db
+Desktop.ini
