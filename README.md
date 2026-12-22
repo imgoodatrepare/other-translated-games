@@ -26,7 +26,7 @@
   * 그리고 **더 많은 것들**
 * **다운로드 / 실행**:
   * **PC**: **[garden-gnome-carnage-kr.zip 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/garden-gnome-carnage-kr.zip)** (압축 해제 후 **`ggc_kr.exe`** 실행 / [폴더 보기](./garden-gnome-carnage)) *(한글 폰트·배경 이미지 `kr_*.png`는 압축 파일 안에 이미 동봉되어 있으므로 별도 다운로드 없이 그대로 실행하면 됩니다.)*
-  * **Android**: **[ggc-kr-android.apk 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/ggc-kr-android.apk)** ([파일 보기](./garden-gnome-carnage/ggc-kr-android.apk)) — Android 7.0(API 24) 이상, 자이로/가속도 기울기 센서로 건물 좌우 조종 + 터치 HUD(`벽돌`, `공습`, `대폭발`, `자이로 영점`) 및 모드 전환(`기울기+터치` / `기울기 전용` / `터치 전용`) 지원
+  * **Android**: **[ggc-kr-android.apk 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/ggc-kr-android.apk)** ([파일 보기](./garden-gnome-carnage/ggc-kr-android.apk)) — Android 7.0(API 24) 이상, 세로(Portrait) 모드 전용 레이아웃(상단 게임 화면 / 하단 컨트롤 분리), 자이로(Roll 축) 기울기 + 터치 HUD(`벽돌`, `공습`, `대폭발`, `자이로 영점`) 및 모드 전환(`기울기+터치` / `기울기 전용` / `터치 전용`) 지원
 * **한국어 패치 내역**:
   * 메인 메뉴, 일시정지 메뉴, 프로팁(16종), 초보자 안내 문구 등 **30개 코드 문자열** 번역
   * 시작 조작 안내(`bg_instructions`) 및 게임 정보 3페이지(`bg_info`, `bg_info2`, `bg_info3`) **배경 이미지 한국어 리터칭** 및 `background_replace` 적용
