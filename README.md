@@ -4,8 +4,9 @@
 간단한 게임들이라 우제트아이 만큼 자세한 검수는 하지 않았습니다. 혹시 이상한 부분 있다면 제보 바랍니다.
 
 > **간편 다운로드 (압축 해제 후 바로 실행)**  
-> - **[Garden Gnome Carnage 한국어판 다운로드 (ZIP)](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/garden-gnome-carnage-kr.zip)** → 압축 풀고 `ggc_kr.exe` 실행  
-> - **[Hyper Princess Pitch v1.7 한국어판 다운로드 (ZIP)](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/hyper-princess-pitch-kr.zip)** → 압축 풀고 `pitch_kr.exe` 실행  
+> - **[Garden Gnome Carnage 한국어판 다운로드 (PC ZIP)](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/garden-gnome-carnage-kr.zip)** → 압축 풀고 `ggc_kr.exe` 실행  
+> - **[Garden Gnome Carnage 안드로이드판 다운로드 (APK)](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/ggc-kr-android.apk)** → 스마트폰에 설치 후 실행 *(자이로 기울기 센서 + 터치 조작 지원)*  
+> - **[Hyper Princess Pitch v1.7 한국어판 다운로드 (PC ZIP)](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/hyper-princess-pitch-kr.zip)** → 압축 풀고 `pitch_kr.exe` 실행  
 > - [전체 릴리스 페이지 보기](https://github.com/imgoodatrepare/other-translated-games/releases)
 
 ---
@@ -23,7 +24,9 @@
   * 좌우 방향키로 빌딩 자체를 움직여 번지 로프에 매달린 정원 요정을 흔들어 엘프들을 날려버리는 독특한 물리 액션
   * 건물에서 벽돌을 뽑아 던지거나(`Spacebar`), 공습(`Shift`/`Enter`)을 호출해 콤보와 하이스코어를 노리는 쾌감
   * 그리고 **더 많은 것들**
-* **다운로드 / 실행**: **[garden-gnome-carnage-kr.zip 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/garden-gnome-carnage-kr.zip)** (압축 해제 후 **`ggc_kr.exe`** 실행 / [폴더 보기](./garden-gnome-carnage)) *(한글 폰트·배경 이미지 `kr_*.png`는 압축 파일 안에 이미 동봉되어 있으므로 별도 다운로드 없이 그대로 실행하면 됩니다.)*
+* **다운로드 / 실행**:
+  * **PC**: **[garden-gnome-carnage-kr.zip 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/garden-gnome-carnage-kr.zip)** (압축 해제 후 **`ggc_kr.exe`** 실행 / [폴더 보기](./garden-gnome-carnage)) *(한글 폰트·배경 이미지 `kr_*.png`는 압축 파일 안에 이미 동봉되어 있으므로 별도 다운로드 없이 그대로 실행하면 됩니다.)*
+  * **Android**: **[ggc-kr-android.apk 바로 다운로드](https://github.com/imgoodatrepare/other-translated-games/releases/latest/download/ggc-kr-android.apk)** ([파일 보기](./garden-gnome-carnage/ggc-kr-android.apk)) — Android 7.0(API 24) 이상, 자이로/가속도 기울기 센서로 건물 좌우 조종 + 터치 HUD(`벽돌`, `공습`, `대폭발`, `자이로 영점`) 및 모드 전환(`기울기+터치` / `기울기 전용` / `터치 전용`) 지원
 * **한국어 패치 내역**:
   * 메인 메뉴, 일시정지 메뉴, 프로팁(16종), 초보자 안내 문구 등 **30개 코드 문자열** 번역
   * 시작 조작 안내(`bg_instructions`) 및 게임 정보 3페이지(`bg_info`, `bg_info2`, `bg_info3`) **배경 이미지 한국어 리터칭** 및 `background_replace` 적용
